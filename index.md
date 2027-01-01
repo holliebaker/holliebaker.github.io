@@ -1,4 +1,4 @@
-# About
+# About.
 
 <img alt="Photograph of Hollie, head and shoulders, against a red brick wall" src="./head.jpg" style="float: right; width: 250px; margin: 1rem" />
 
@@ -7,13 +7,34 @@ I'm an [associate lecturer](https://www.bathspa.ac.uk/our-people/hollie-baker/) 
 I also work with [Bristol Braille Technology CIC]https://bristolbraille.org) developing software for their [Canute Scientific multi-line Braille workstation](https://canute-scientific.bristolbraille.org/). My current project aims to improve access to mathematics through Braille. 
 As a Braille reader, I'm excited to work on Bristol Braille's open source projects which improve access to STEM subjects for blind people, and allow them to collaborate with sighted colleagues on an equal footing.
 
+### The Harefoot Project.
+
+I'm currently working on the [Harefoot project](https://harefoot.dev), a text mode office suite. We're thrilled to be funded by the [NLNet Foundation's NGI0 Commons Fund](https://nlnet.nl/commonsfund/).
+
+Our aim is to bring the apps that Bristol Braille created for their [Canute Workstations](https://gitlab.com/Bristol-Braille/) to the mainstream. 
+With a screen of 9x40 to work with, their user interface is clean and efficient, maximising data and minimising noise, which benefits blind and sighted users alike.
+
+## Tactile graphics on the Index Braille Embosser
+
+We are lucky enough to have an [Everest embosser](https://indexbraille.com/product/everest-d-v5/) Braille embosser at the university, and my latest *thing* has been using it to print tactile graphics. 
+
+<img alt="Preview of aa snowman, green dots are displayed on a black background" src="./index-snowman.png" style="float: right; width: 250px; margin: 1rem" />
+
+Index have a [Windows app](https://indexbraille.com/learn-more/index-braille-tactile-graphics/) for converting images into files that can be embossed on their machines. it works well, but I wanted a simple command line tool.
+index Braille's protocol was beautifully simple: just give it a list of cartesian co-ordinates and it'll make dots in those places.
+So I built [this](https://github.com/holliebaker/path2dots). it's a python script that traces the paths in an SVG file to create trails of dots on paper. It is far from perfect, but at least now it doesn't tear the paper!
+
+### Canute Demonstrations.
+
 I've also produced some demonstration and promotional videos for the Canute, as well as exhibiting with Bristol Braille at sight loss events, most recently [Sight Village Central](https://www.qac.ac.uk/exhibitions/sight-village-events-2026--dates--venues/1080.htm), and demonstrated how the Canute can be used in maths and computer science at [New College Worcester](https://ncw.co.uk). 
 
 Watch our demo videos, with Steph Sergeant, director of [Vision Through Sound](https://www.visionthroughsound.co.uk/) on [Bristol Braille YouTube channel](https://www.youtube.com/@bristolbrailletechnology8169).
 <iframe width="100%" height="100%" src="https://www.youtube.com/embed/videoseries?si=SpMLwoNDXhONGOb9&amp;list=PLT4qC2AcmGbehS5U-6YqyIosIpACxGHq_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-## Projects.
+## Side Quests
 
+- [Harefoot](https://gitlab.com/harefoot/harefoot): text mode productivity suite based on Bristol Braille's apps.
+- [path2dots](https://github.com/holliebaker/path2dots): a script for converting SVGs into `.ibe` files which can be embossed as dotty graphics on [Index Braille embossers](https://indexbraille.com/).
 - [Console Graph Theory](https://gitlab.com/holliebaker/console-graph-theory): born from a [transport map application for the Canute](https://www.youtube.com/watch?v=eyMrDcISekU) and a desire for Braille graphs for a lecture on Monday, I spent a weekend adapting the [tactile transport maps](https://gitlab.com/Bristol-Braille/console-condensed-cartographs) to show [GraphViz](https://graphviz.org/) files. I had great fun adding (oddly satisfying) edge scrolling, neighbour and connected component filters, and the ability to annotate and edit the graph, saving it back to GraphViz format. 
 
 - The Creative Industry Challenge students at BSU took the graph viewer and transformed it into an interactive fiction creator and viewer. Aftor all, in computer science, anything can be a graph if you look at it the right way. The [Story Tree](https://gitlab.com/Bristol-Braille/console-story-tree) lets you play stories, containing mini games, on the Canute, as well as work with the story's tree structure in the graph viewer, and export to twine. 
