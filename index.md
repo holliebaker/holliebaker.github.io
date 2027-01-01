@@ -16,9 +16,9 @@ With a screen of 9x40 to work with, their user interface is clean and efficient,
 
 ## Tactile graphics on the Index Braille Embosser
 
-We are lucky enough to have an [Everest embosser](https://indexbraille.com/product/everest-d-v5/) Braille embosser at the university, and my latest *thing* has been using it to print tactile graphics. 
-
 <img alt="Preview of aa snowman, green dots are displayed on a black background" src="./index-snowman.png" style="float: right; width: 250px; margin: 1rem" />
+
+We are lucky enough to have an [Everest embosser](https://indexbraille.com/product/everest-d-v5/) Braille embosser at the university, and my latest *thing* has been using it to print tactile graphics. 
 
 Index have a [Windows app](https://indexbraille.com/learn-more/index-braille-tactile-graphics/) for converting images into files that can be embossed on their machines. it works well, but I wanted a simple command line tool.
 index Braille's protocol was beautifully simple: just give it a list of cartesian co-ordinates and it'll make dots in those places.
