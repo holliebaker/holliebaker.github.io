@@ -2,7 +2,7 @@
 
 <img alt="Photograph of Hollie, head and shoulders, against a red brick wall" src="./head.jpg" style="float: right; width: 250px; margin: 1rem" />
 
-I'm an [associate lecturer](https://www.bathspa.ac.uk/our-people/hollie-baker/) in Computer Science and Creative Computing at [Bath Spa Uni(https://www.bathspa.ac.uk/). 
+I'm an [associate lecturer](https://www.bathspa.ac.uk/our-people/hollie-baker/) in Computer Science and Creative Computing at [Bath Spa Un]i(https://www.bathspa.ac.uk/). 
 
 I also work with [Bristol Braille Technology CIC]https://bristolbraille.org) developing software for their [Canute Scientific multi-line Braille workstation](https://canute-scientific.bristolbraille.org/). My current project aims to improve access to mathematics through Braille. 
 As a Braille reader, I'm excited to work on Bristol Braille's open source projects which improve access to STEM subjects for blind people, and allow them to collaborate with sighted colleagues on an equal footing.
@@ -38,7 +38,7 @@ Past projects that I've let go a bit stale:
 
 ## Academic Qualifications.
 
-I got my [PhD](https://purehost.bath.ac.uk/ws/portalfiles/portal/360721124/submit-final.pdf) from [the University of Bath](https://bath.ac.uk( in 2025, studying cylindrical algebraic decomposition, an algorithm in real algebraic geometry. As part of my work, I extended [QEPCAD-B](https://github.com/monotone-cad/qepcad-monotone), an open source cylindrical algebraic decomposition program written in C, to produce cells with certain desirable properties. 
+I got my [PhD](https://purehost.bath.ac.uk/ws/portalfiles/portal/360721124/submit-final.pdf) from [the University of Bath](https://bath.ac.uk) in 2025, studying cylindrical algebraic decomposition, an algorithm in real algebraic geometry. As part of my work, I extended [QEPCAD-B](https://github.com/monotone-cad/qepcad-monotone), an open source cylindrical algebraic decomposition program written in C, to produce cells with certain desirable properties. 
 
 My undergraduate degree is also in Computer Science. 
 
